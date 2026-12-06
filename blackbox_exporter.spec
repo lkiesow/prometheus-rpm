@@ -7,7 +7,7 @@
 
 Name:          blackbox_exporter
 Summary:       Blackbox exporter
-Version:       0.29.1
+Version:       0.30.0
 Release:       2%{?dist}
 License:       ASL 2.0
 
@@ -102,6 +102,9 @@ fi
 
 
 %changelog
+* Sun Dec 06 2026 Lars Kiesow <lkiesow@uos.de> - 0.30.0-2
+- Update to 0.30.0
+
 * Thu Oct 22 2026 Lars Kiesow <lkiesow@uos.de> - 0.29.1-2
 - Update to 0.29.1
 
