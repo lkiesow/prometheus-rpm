@@ -4,7 +4,7 @@
 
 Name:          matrix-alertmanager-receiver
 Summary:       Send Alertmanager alerts to Matrix rooms
-Version:       2026.12.3
+Version:       2026.12.9
 Release:       1%{?dist}
 License:       GPL-3+
 
@@ -82,6 +82,9 @@ fi
 
 
 %changelog
+* Thu Dec 10 2026 Lars Kiesow <lkiesow@uos.de> - 2026.12.9-1
+- Update to 2026.12.9
+
 * Thu Dec 03 2026 Lars Kiesow <lkiesow@uos.de> - 2026.12.3-1
 - Update to 2026.12.3
 
