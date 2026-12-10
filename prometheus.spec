@@ -5,7 +5,7 @@
 
 Name:          prometheus
 Summary:       Prometheus systems monitoring and alerting toolkit
-Version:       3.13.6
+Version:       3.13.7
 Release:       4%{?dist}
 License:       ASL 2.0
 
@@ -91,6 +91,9 @@ fi
 
 
 %changelog
+* Thu Dec 10 2026 Lars Kiesow <lkiesow@uos.de> - 3.13.7-4
+- Update to 3.13.7
+
 * Thu Dec 03 2026 Lars Kiesow <lkiesow@uos.de> - 3.13.6-4
 - Update to 3.13.6
 
